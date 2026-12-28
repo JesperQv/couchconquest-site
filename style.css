@@ -10,6 +10,8 @@ img { display: block; max-width: 100%; height: auto; }
 .sparks { position: absolute; z-index: -1; top: 0; left: 0; width: 100%; height: 1440px; pointer-events: none; }
 
 h1 { width: min(88vw, 780px); margin: 0 auto; padding: 44px 0 34px; }
+/* The logo file has more empty space (its teal glow) on the right, so nudge the artwork to the middle */
+h1 img { transform: translateX(3.8%); }
 
 .about { max-width: 44rem; margin: 0 auto; padding: 0 1.2rem clamp(2.5rem, 6vw, 5rem); text-align: center; text-wrap: balance; }
 h2 { margin-bottom: .8rem; color: var(--gold); font: 700 clamp(1.6rem, 3.2vw, 2.4rem)/1.2 Cinzel, serif; }
