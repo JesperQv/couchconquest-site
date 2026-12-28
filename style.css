@@ -12,6 +12,8 @@ h1 { width: min(88vw, 780px); margin: 0 auto; padding: 44px 0 34px; }
 .about { max-width: 44rem; margin: 0 auto; padding: 0 1.2rem clamp(2.5rem, 6vw, 5rem); text-align: center; text-wrap: balance; }
 h2 { margin-bottom: .8rem; color: var(--gold); font: 700 clamp(1.6rem, 3.2vw, 2.4rem)/1.2 Cinzel, serif; }
 
+.status { margin-top: 1.4rem; color: var(--teal); font-weight: 800; }
+
 .shots { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; width: min(94vw, 1160px); margin-inline: auto; }
 .shots a:first-child { grid-column: 1 / -1; }
 .shots img { width: 100%; }
