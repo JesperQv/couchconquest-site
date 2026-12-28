@@ -3,9 +3,11 @@
 
 :root { --ivory: #f3e5ca; --gold: #ffc85a; --teal: #39b8b2; }
 * { box-sizing: border-box; margin: 0; }
-body { background: #000 url(img/glow.webp) center top / max(2560px, 100%) auto no-repeat; color: var(--ivory); font: 500 1.2rem/1.6 "Nunito Sans", sans-serif; overflow-x: hidden; }
+body { background: #000 url(img/glow.webp?v=2) center top / max(2560px, 100%) auto no-repeat; color: var(--ivory); font: 500 1.2rem/1.6 "Nunito Sans", sans-serif; overflow-x: hidden; }
 img { display: block; max-width: 100%; height: auto; }
 :focus-visible { outline: 3px solid var(--teal); outline-offset: 4px; }
+
+.sparks { position: absolute; z-index: -1; top: 0; left: 0; width: 100%; height: 1440px; pointer-events: none; }
 
 h1 { width: min(88vw, 780px); margin: 0 auto; padding: 44px 0 34px; }
 
@@ -40,6 +42,7 @@ dialog[open] { display: grid; grid-template-rows: auto minmax(0, 1fr); }
   .previous { left: calc(50% - 5.5rem); }
   .next { right: calc(50% - 5.5rem); }
   body { background-size: 1300px auto; }
+  .sparks { height: 800px; }
   h1 { padding: 28px 0 20px; }
   .shots { grid-template-columns: 1fr; }
 }
