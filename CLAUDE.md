@@ -15,4 +15,5 @@ The website for the game, at couchconquest.com, hosted on GitHub Pages. Plain HT
 - Plain words, no abbreviations: Versus, not PvP.
 - Page text is a draft until Jesper has rewritten it. Don't change words he has written unless he asks.
 - Pictures are `.webp`, 1920 wide, with a `-960` copy for small screens.
+- When `style.css` or `script.js` changes, change its `?v=` in `index.html` too, or browsers keep using their saved copy.
 - Check changes at phone width (390px) as well as desktop.
